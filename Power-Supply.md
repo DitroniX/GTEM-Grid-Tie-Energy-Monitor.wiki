@@ -20,9 +20,10 @@ _Note: The VBUS Diode is only used for protection, preventing any DC from extern
 
 _Schematic Snippet_
 
-<a href="https://ditronix.net/wp-content/uploads/2023/01/GTEM-ESP32-ATM90E26-SDK-v1-2212-105-Power-Supply-USB-Interface.jpg" target="_blank" rel="noopener"><img class="aligncenter wp-image-2955 size-full" src="https://ditronix.net/wp-content/uploads/2023/01/GTEM-ESP32-ATM90E26-SDK-v1-2212-105-Power-Supply-USB-Interface.jpg" alt="" width=100% /></a>
+<img class="aligncenter wp-image-2955 size-full" src="https://ditronix.net/wp-content/uploads/2023/01/GTEM-ESP32-ATM90E26-SDK-v1-2212-105-Power-Supply-USB-Interface.jpg" alt=""  />
 
 &nbsp;
+
 
 **AC Power**
 
