@@ -1,6 +1,6 @@
 **Other Details**
 
-Further information on this product may be found in our [downloads](https://ditronix.net/index.php/downloads/) and Website [Wiki](https://ditronix.net/wiki/) pages (which are being migrated to GitHub). 
+Further information on this product may be found in our [downloads](https://ditronix.net/downloads/) and Website [Wiki](https://ditronix.net/wiki/) pages (which are being migrated to GitHub). 
 
 Other technical information and code examples are shared in these expanding [GitHub](https://github.com/DitroniX) Pages. 
 
