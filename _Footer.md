@@ -6,7 +6,7 @@ Other technical information and code examples are shared in these expanding [Git
 
 Project information may also be found on [Hackster.io](https://www.hackster.io/ditronix)
 
-We value our customers and should you have any other questions, please feel free to ask a question on:
+We value our customers and users of your products, should you have any other questions, or feedback to share to others, please feel free to:
 
 * https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions 
-* [Website - Contact Us](https://ditronix.net/contact/).
+* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
