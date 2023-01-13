@@ -1,4 +1,4 @@
-**This Wiki with a working document and will eveolve as questions are asked, in order to hopefully help others.**
+**This Wiki with a working _living_ document and will evolve as questions are asked, in order to hopefully help others.**
 
 ***
 
