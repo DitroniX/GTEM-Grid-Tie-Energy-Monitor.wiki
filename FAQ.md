@@ -1,4 +1,4 @@
-**This Wiki with a working _living_ document and will evolve as questions are asked, in order to hopefully help others.**
+**This Wiki is a working _living_ document and will evolve as questions are asked, in order to hopefully help others.**
 
 ***
 
@@ -36,7 +36,7 @@ Absolutely not a problem.  You can have both safely connected.  This is also goo
 
 **My CT Clamp is a different ratio than the YHDC SCT-013-000, will it still work?**
 
-The clamp will still work, although depending on the clamp voltage output for a given current, you may need to adjust the formulas or gain.
+The clamp will still work, although depending on the clamp voltage output for a given current, you may need to adjust the formulas, gain, Igain.
 
 As the output voltage derived from the CT Clamp is proportional to the Burden resistor value (on GTEM it is 12 Ohms ±1%), based on the amount of current flowing through it, you may need to check to see if the clamp has a built in Burden resistor - using an ohm (resistance), meter.
 
@@ -44,11 +44,40 @@ Typically, the YHDC SCT-013-000 is around 100 ohms @ 1:2000 turns ratio, open ci
 
 An online calculator which may assist can be found: [Burden Calculator](https://www.electrical4u.net/calculator/what-is-ct-burden-resistor-burden-resistor-calculator/)
 
-If your CT is in free air, has lower resistance open circuit, say 10-20 ohms across the terminals, then it is possible it has a built in Burden resistor.
+If your CT is in free air, has a lower resistance open circuit, say 10-20 ohms across the terminals, then it is possible it has a built in Burden resistor.
 
-You may then need to open (disable), the Burden solder link on the GTEM board bottom, or you may overload the current sensor as the CT Burden resistor would effectively be in parallel with the GTEM Burden and not get the desired output and lead to saturation.
+You may then need to open (disable), the Burden _solder link_ on the GTEM board bottom, or you may overload the current sensor as the CT Burden resistor would effectively be in parallel with the GTEM Burden, so not getting the desired output and lead to saturation.
 
 ***
+
+**The board has an I2N and I2P input.  Do I connect anything to this?**
+
+In the short term, no, leave it unconnected.  It can be used for example current sampling but you are using the I1N and I1P inputs already for this, via the CT Clamp.  
+
+***
+
+**Why is the CT Clamp on the I1N and I1P inputs?**
+
+The reason for using this input, is that it has a PGA (Programmable Gate Array), which allows the input gain to be tweaked between 1 and 24, before it goes into the ADC.  See the application note, page 51.
+
+***
+**Have updated values in the Set Point Calculator, but the readings are out.  Do I have to update the checksums, every time I change a value?**
+
+Yes, you  _must _update the checksums, or you will get erroneous readings.
+
+***
+Would like to use the board on ESPHome, do you have an example code for this?
+
+Unfortunately ESPHome is not currently used here in my lab, only Domoticz - so have not tested but certainly no reason for it not to work.  
+
+An _ATM90E32 Power Sensor_ version is provided on the below ATM90E32 link - with additional examples for single phase.  This may work and certainly worth a try - feedback welcomed!.  
+
+[https://esphome.io/components/sensor/atm90e32.html](https://esphome.io/components/sensor/atm90e32.html)
+
+***
+
+
+
 
 
 
