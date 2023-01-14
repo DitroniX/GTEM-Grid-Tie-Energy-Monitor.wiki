@@ -28,10 +28,10 @@ The <strong>ATMEL M90E26</strong> is a high-performance wide-span energy meter
 </li>
  	<li><strong>Input Voltage Ranges</strong>
 <ul>
- 	<li><strong>I1</strong> = 5uV to 25mV RMS <em>(When Gain is 24) (GTEM connects to AC Input via potential divider)</em></li>
- 	<li><strong>I2</strong> = 120uV to 600mV RMS <em>(When Gain is 1)</em></li>
- 	<li><strong>VP</strong> = 120uV to 600mV RMS (GTEM connects to CT Clamp jack socket)</li>
- 	<li><strong>VN</strong> = 120uV to 600mV RMS (GTEM Not used but goes to header)</li>
+ 	<li><strong>I1</strong> = 120uV to 600mV RMS <em>[When Gain is 1, or 5uV to 25mV RMS When Gain is 24] (GTEM connects to CT Clamp jack socket)</em></li>
+ 	<li><strong>I2</strong> = 120uV to 600mV RMS <em>(GTEM Not used but goes to header)</em></li>
+ 	<li><strong>VP</strong> = 120uV to 600mV RMS (GTEM connects to _ACV_IN_ AC Input via potential divider)</li>
+ 	<li><strong>VN</strong> = 120uV to 600mV RMS (GTEM Not used)</li>
 </ul>
 </li>
  	<li><strong>ADC Resolution</strong>
