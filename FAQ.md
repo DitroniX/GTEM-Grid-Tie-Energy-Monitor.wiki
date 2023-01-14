@@ -58,7 +58,13 @@ In the short term, no, leave it unconnected.  It can be used for example, curren
 
 **Why is the CT Clamp on the I1N and I1P inputs?**
 
-The reason for using this input, is that it has a PGA (Programmable Gate Array), which allows the input gain to be tweaked between 1 and 24, before it goes into the ADC.  Please see the application note, page 51.
+The reason for using this input, is that it has a PGA (Programmable Gate Array), which allows the input gain to be tweaked between 1 and 24, before it goes into the ADC.  
+
+For information, the I1 differential inputs have a potential range of 5uV to 600mV, _although_ this stepped in ranges 1, 4, 8, 16 and 24, via the MMode register 2BH. 
+
+So 5uV to 25mV RMS when Gain is 24, and the extreme, 120uV to 600mV RMS when Gain is set to 1.  _The gain is ideally left at 1._
+
+More details on the MMode register 2BH can be seen on the Datasheet page 31.
 
 ***
 **Can I use a Current Shunt, rather than a Current Clamp?**
