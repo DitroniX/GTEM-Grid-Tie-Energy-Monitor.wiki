@@ -66,7 +66,7 @@ The reason for using this input, is that it has a PGA (Programmable Gate Array),
 Yes, you  _must _update the checksums, or you will get erroneous readings.
 
 ***
-Would like to use the board on ESPHome, do you have an example code for this?
+**Would like to use the board on ESPHome, do you have an example code for this?**
 
 Unfortunately ESPHome is not currently used here in my lab, only Domoticz - so have not tested but certainly no reason for it not to work.  
 
