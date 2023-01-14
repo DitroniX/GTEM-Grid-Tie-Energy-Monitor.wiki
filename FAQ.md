@@ -52,18 +52,26 @@ You may then need to open (disable), the Burden _solder link_ on the GTEM board 
 
 **The board has an I2N and I2P input.  Do I connect anything to this?**
 
-In the short term, no, leave it unconnected.  It can be used for example current sampling but you are using the I1N and I1P inputs already for this, via the CT Clamp.  
+In the short term, no, leave it unconnected.  It can be used for example, current sampling, but you are using the I1N and I1P inputs already for this, via the CT Clamp.
 
 ***
 
 **Why is the CT Clamp on the I1N and I1P inputs?**
 
-The reason for using this input, is that it has a PGA (Programmable Gate Array), which allows the input gain to be tweaked between 1 and 24, before it goes into the ADC.  See the application note, page 51.
+The reason for using this input, is that it has a PGA (Programmable Gate Array), which allows the input gain to be tweaked between 1 and 24, before it goes into the ADC.  Please see the application note, page 51.
 
 ***
+**Can I use a Current Shunt, rather than a Current Clamp?**
+
+You certainly could in theory add extra circuitry BUT this would _REMOVE Mains Isolation_ to the GTEM board  - _which is NOT safe_!  
+
+Would recommend ONLY using the Current Clamp so you have a _physical safety barrier_ to High Voltage Mains.
+
+***
+
 **Have updated values in the Set Point Calculator, but the readings are out.  Do I have to update the checksums, every time I change a value?**
 
-Yes, you  _must _update the checksums, or you will get erroneous readings.
+Yes, you  _must_ update the checksums, or you will get erroneous readings.
 
 ***
 **Would like to use the board on ESPHome, do you have an example code for this?**
