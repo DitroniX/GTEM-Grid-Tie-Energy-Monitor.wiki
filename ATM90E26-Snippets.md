@@ -222,4 +222,4 @@ mean active/ reactive/ apparent power, frequency, power factor and phase angle</
 **Other External Information That Maybe Of Interest** 
 
 CT Clamp Report	
-<li><strong><a href="https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/files/YhdcCTReportIss6.pdf" target="_blank" rel="noopener">CT Clamp</a></strong>
+<li><strong><a href="https://docs.openenergymonitor.org/_downloads/79920cf9f5ee68a06810965bf002a92f/YhdcCTReportIss6.pdf" target="_blank" rel="noopener">CT Clamp</a></strong>
