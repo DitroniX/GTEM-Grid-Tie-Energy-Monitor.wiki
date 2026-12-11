@@ -89,3 +89,5 @@ Unfortunately ESPHome is not currently used here in my lab, only Domoticz - so h
 An ATM90E32 Power Sensor version is provided on the below ATM90E32 link - with additional examples for single phase. This may work and certainly worth a try - feedback welcomed!.
 
 https://esphome.io/components/sensor/atm90e32.html
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
