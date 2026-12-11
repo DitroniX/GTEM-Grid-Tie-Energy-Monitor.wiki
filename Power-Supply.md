@@ -29,7 +29,7 @@ _Schematic Snippet_
 
 In order to make use of the ATM90E26 Energy Monitor functions, you will require to power the board via an AC power supply.
 
-Examples of suitable <strong>Low Voltage 4 to 12V AC power supplies</strong> are <strong>bell transformers</strong> such as the <a href="https://www.tlc-direct.co.uk/Products/TCTR7.html" target="_blank" rel="noopener">TR7</a>, <a href="https://www.amazon.co.uk/Byron-7770-wired-rail-transformer/dp/B0001NQ02I/ref=sr_1_8" target="_blank" rel="noopener">Byron Din Rail</a>, or <a href="https://www.tradesparky.com/wiring-accessories/domestic-bells-and-chimes/transformers/gbrook-dat01a-transformer-812v" target="_blank" rel="noopener">DATA01A Transformer</a>.  <em>These may vary in different countries but local sourcing should be straight forward.</em>
+Examples of suitable <strong>Low Voltage 4 to 12V AC power supplies</strong> are <strong>bell transformers</strong> such as the <a href="https://www.tlc-direct.co.uk/Products/TCTR7.html" target="_blank" rel="noopener">TR7</a>, Byron Din Rail, or <a href="https://www.tradesparky.com/wiring-accessories/domestic-bells-and-chimes/transformers/gbrook-dat01a-transformer-812v" target="_blank" rel="noopener">DATA01A Transformer</a>.  <em>These may vary in different countries but local sourcing should be straight forward.</em>
 
 The important point is that you <strong>must have <span style="text-decoration: underline;">AC</span> output</strong> from the power supply and <strong>not DC output</strong>!   <em>This applies when energy monitoring as it needs AC to operate.</em>
 
