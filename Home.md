@@ -1,10 +1,26 @@
-Welcome to the **GTEM Grid Tie Energy Monitor** wiki!
+# GTEM Grid-Tie Energy Monitor
+
+<!-- ditronix-project-overview -->
+GTEM is the original ESP32 and ATM90E26 energy-monitoring project, retained alongside links to its newer alternatives.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Generation | Superseded board; current alternatives are listed below. |
+| Controller and meter | ESP32-WROOM and ATM90E26. |
+| Sensing | Current-clamp input and isolated low-voltage AC reference. |
+| Peripherals | EEPROM, OLED connection, opto input and user GPIO. |
+| Resources | Original setup information and firmware examples. |
+<!-- /ditronix-project-at-a-glance -->
 
 ### NOTE: This version has now been superseded by:
 
