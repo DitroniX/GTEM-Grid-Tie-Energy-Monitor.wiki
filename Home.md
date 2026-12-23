@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the **GTEM Grid Tie Energy Monitor** wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
+[Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### NOTE: This version has now been superseded by:
