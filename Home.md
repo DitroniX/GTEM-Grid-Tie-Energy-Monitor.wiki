@@ -2,6 +2,12 @@
 
 Welcome to the **GTEM Grid Tie Energy Monitor** wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ### NOTE: This version has now been superseded by:
 
 - [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-s3-ai/)
